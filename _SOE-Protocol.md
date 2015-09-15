@@ -1,1 +1,0 @@
-Any information relating to the actual protocol are located here.
