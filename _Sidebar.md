@@ -1,7 +1,7 @@
 # Protocol
 ### Packets
 [Session Request][packet1]  
-[Session Response][packet2]
+[Session Response][packet2]  
 [Reliable Data][packet9]
 
 ### Messages
