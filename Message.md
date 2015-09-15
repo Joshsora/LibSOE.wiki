@@ -32,7 +32,7 @@ SOEWriter writer = new SOEWriter(0x02, true);
 Calling `GetFinalSOEPacket` on a writer that is set-up to write messages will try to handle it gracefully, and return a `Reliable Data` packet. If the message is fragmented however, the method will return null. So, while it's possible to use this as a shortcut, it's not advised unless you are certain that the message size will be less than the client's buffer size.
 
 ## Fragmentation
-If a message is larger than the client's buffer size then the message will be fragmented into fragments that would fill the client's buffer size.
+If a message is larger than the client's buffer size then the message will be fragmented into fragments that would fill the client's buffer size. This message is then only capable of being sent through a `Fragmented Reliable Data` packet.
 
 [message]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEMessage.cs
 [example]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Handlers/SOEHandlers.cs
