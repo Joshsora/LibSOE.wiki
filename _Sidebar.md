@@ -26,3 +26,8 @@
 
 [message]: https://github.com/Joshsora/LibSOE/wiki/Message
 [message19]: https://github.com/Joshsora/LibSOE/wiki/Multi-data-Message
+
+[datatypes]: https://github.com/Joshsora/LibSOE/wiki/Data-Types
+[crc32]: https://github.com/Joshsora/LibSOE/wiki/CRC32
+[compression]: https://github.com/Joshsora/LibSOE/wiki/Compression
+[encryption]: https://github.com/Joshsora/LibSOE/wiki/Encryption
