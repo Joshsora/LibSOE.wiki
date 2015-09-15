@@ -18,8 +18,8 @@
 [Multi-data][message19]
 
 ## Game-specific Information
-*Free Realms*
-[Star Wars Galaxies][starwars]
+*Free Realms*  
+[Star Wars Galaxies][starwars]  
 [Vanguard: Saga of Heroes][vgo]
 
 [packet]: https://github.com/Joshsora/LibSOE/wiki/Packet
