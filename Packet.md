@@ -30,4 +30,4 @@ Calling `GetFinalSOEMessage` on a writer that is set-up to write packets will re
 [packet]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEPacket.cs
 [message]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEMessage.cs
 [handlers]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Handlers/SOEHandlers.cs
-[crc]: https://github.com/Joshsora/LibSOE/wiki/CRC
+[crc]: https://github.com/Joshsora/LibSOE/wiki/CRC32
