@@ -17,7 +17,8 @@ You can use the method attribute `SOEMessageHandler` to handle messages specific
 **Example:**
 ```csharp
 [SOEMessageHandler("LOGIN_REQUEST", 0x01, "CGAPI_527")]
-public static void HandleLoginRequest(SOEClient sender, SOEMessage message) {
+public static void HandleLoginRequest(SOEClient sender, SOEMessage message)
+{
     ...
 }
 ```
