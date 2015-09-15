@@ -6,7 +6,7 @@ Some packets require that certain bytes of the CRC32 are appended to the end of 
 
 ## Implementation
 Found in `SOEProtocol`. Look in there for the static CRCTable.
-```
+```csharp
 public uint GetCRC32Checksum(uint crcSeed, byte[] packet)
 {
     uint nCrc = CRCTable[(~crcSeed) & 0xFF];
