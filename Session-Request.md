@@ -3,7 +3,7 @@ Starts the connection handshake.
 
 The _only_ packet that can be sent to the server from a new client. Any packets sent before this one are ignored. Replied to with `Session Response`.
 
-**OpCode**: 0x01. **Compressable**: No, **Encryptable**: No
+**OpCode**: 0x01. **Compressable**: No, **Encryptable**: No, **Append CRC**: No
 
 ## Packet Analysis
 ### Details:
