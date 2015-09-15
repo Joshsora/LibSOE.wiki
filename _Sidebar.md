@@ -5,7 +5,7 @@
 [Session Response][packet2]  
 [Reliable Data][packet9]  
 [Fragmented Reliable Data][packetD]
-[Acknowledge Reliable Data][packet15]
+[Reliable Data Acknowledge][packet15]
 
 ### Messages
 [What is a Message?][message]  
