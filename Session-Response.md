@@ -3,7 +3,7 @@ Response to `Session Request`. Ends the connection handshake.
 
 Sent from the server to the client when a connection is accepted.
 
-**OpCode**: 0x02. **Compressable**: No, **Encryptable**: No
+**OpCode**: 0x02. **Compressable**: No, **Encryptable**: No, **Append CRC**: No
 
 ## Packet Analysis
 ### Details:
