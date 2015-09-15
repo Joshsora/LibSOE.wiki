@@ -1,6 +1,6 @@
 ## Details
 
-This packet is used to send application-specific messages.
+This packet is used to send application-specific messages reliably. This packet MUST be responded with a `Reliable Data Acknowledge` packet with the appropriate sequence number.
 
 **OpCode**: 0x09. **Compressable**: Yes, **Encryptable**: Unsure
 
