@@ -1,5 +1,5 @@
 ## Common Data Types
-This is a list of common sendable data types using in the SOE protocol.
+This is a list of common sendable data types used in the SOE protocol.
 
 | Type       |  C#    | Description                                                    |
 |------------|--------|----------------------------------------------------------------|
