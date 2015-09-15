@@ -17,6 +17,11 @@
 [What is a Message?][message]  
 [Multi-data][message19]
 
+## Game-specific Information
+*Free Realms*
+[Star Wars Galaxies][starwars]
+[Vanguard: Saga of Heroes][vgo]
+
 [packet]: https://github.com/Joshsora/LibSOE/wiki/Packet
 [packet1]: https://github.com/Joshsora/LibSOE/wiki/Session-Request
 [packet2]: https://github.com/Joshsora/LibSOE/wiki/Session-Response
@@ -31,3 +36,6 @@
 [crc32]: https://github.com/Joshsora/LibSOE/wiki/CRC32
 [compression]: https://github.com/Joshsora/LibSOE/wiki/Compression
 [encryption]: https://github.com/Joshsora/LibSOE/wiki/Encryption
+
+[starwars]: http://wiki.swganh.org/index.php/Main_Page
+[vgo]: http://wiki.vgoemulator.net/Docs/Main_Page
