@@ -1,4 +1,10 @@
 # Protocol
+### General Information
+[Data types][datatypes]
+[Seeded CRC32][crc32]
+[Compression][compression]
+[Encryption][encryption]
+
 ### Packets
 [What is a Packet?][packet]  
 [Session Request][packet1]  
