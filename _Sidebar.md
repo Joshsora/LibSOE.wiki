@@ -1,0 +1,1 @@
+Any information regarding the actual SOE protocol can be found here.
