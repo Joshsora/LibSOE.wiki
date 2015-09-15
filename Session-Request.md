@@ -1,12 +1,9 @@
-# Session Request (0x01)
-
 ## Details
 Starts the connection handshake.
 
-The _only_ packet that can be sent to the server from a new client. Any packets sent before this one are ignored. Replied to with `Session Response (0x02)`.
+The _only_ packet that can be sent to the server from a new client. Any packets sent before this one are ignored. Replied to with `Session Response`.
 
-**Compressable**: No  
-**Encryptable**: No
+**OpCode**: 0x01. **Compressable**: No, **Encryptable**: No
 
 ## Packet Analysis
 ### Details:
@@ -19,7 +16,7 @@ The _only_ packet that can be sent to the server from a new client. Any packets 
 | **Unknown** | uint32?  | Net?       | It's _always_ 3.                                       |
 
 ### Example:
-`02 00 00 00 00 03 2A 42 D7 8E 00 00 02 00 43 47 41 50 49 5f 35 32 37 00 00 00 00 03`
+`00 01 00 00 00 03 2A 42 D7 8E 00 00 02 00 43 47 41 50 49 5f 35 32 37 00 00 00 00 03`
 > CRC Length: 0x03  
 > Session ID: 0x2A42D78E  
 > Buffer Size: 0x2000  
