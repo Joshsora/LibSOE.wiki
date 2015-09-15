@@ -8,6 +8,7 @@ A 'message' is an application-specific piece of data that is sent through the `R
 | Data          | N/A      | N/A        | The actual data.                                              |
 
 *Some applications that use SOE's protocol have an Operand Count before the OpCode. This is not currently supported.*  
+
 **Implementation:** [SOEMessage][message]
 
 ## Handling a Message
