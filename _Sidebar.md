@@ -1,8 +1,9 @@
 # Protocol
-* [Packets][packets]
-    * [Session Request][packet1]
-    * [Session Response][packet2]
-* [Messages][messages]
+### Packets
+> [Session Request][packet1]  
+> [Session Response][packet2]
+
+### Messages
 
 [packets]: https://github.com/Joshsora/LibSOE/wiki/Packet-documentation
 [messages]: https://github.com/Joshsora/LibSOE/wiki/Message-documentation
