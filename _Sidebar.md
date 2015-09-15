@@ -2,11 +2,13 @@
 ### Packets
 [Session Request][packet1]  
 [Session Response][packet2]
+[Reliable Data][packet9]
 
 ### Messages
-
-[packets]: https://github.com/Joshsora/LibSOE/wiki/Packet-documentation
-[messages]: https://github.com/Joshsora/LibSOE/wiki/Message-documentation
+[Multi-data][message19]
 
 [packet1]: https://github.com/Joshsora/LibSOE/wiki/Session-Request
 [packet2]: https://github.com/Joshsora/LibSOE/wiki/Session-Response
+[packet9]: https://github.com/Joshsora/LibSOE/wiki/Reliable-Data
+
+[message19]: https://github.com/Joshsora/LibSOE/wiki/Multi-data-Message
