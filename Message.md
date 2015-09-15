@@ -15,7 +15,7 @@ A "message" is an application-specific piece of data that is sent through the `R
 You can use the method attribute `SOEMessageHandler` to handle messages specific to the application you are writing/emulating.
 
 **Example:**
-```
+```csharp
 [SOEMessageHandler("LOGIN_REQUEST", 0x01, "CGAPI_527")]
 public static void HandleLoginRequest(SOEClient sender, SOEMessage message) {
     ...
@@ -26,7 +26,7 @@ Another example of it's usage can be found in the SOEHandlers file found [here][
 
 ## Writing a Message
 You can write messages through an `SOEWriter` instance that has been initialized to write messages.
-```
+```csharp
 SOEWriter writer = new SOEWriter(0x02, true);
 ```
 
