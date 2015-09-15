@@ -10,6 +10,7 @@ A "packet" is the most basic form of data that can be sent from either the clien
 | OpCode        | uint16  | Net        | The type of packet. (The operation that should be carried out) |
 | Compression   | boolean | N/A        | Determines whether the packet args are compressed. (Will only appear in compress-able packets) |
 | Packet Args   | N/A     | N/A        | The data for this packet.                                      |
+| CRC Checksum  | byte[]  | Net        | The CRC of the entire contents of the packet. More info [here][crc]. (Will only appear if the packet requires that a CRC32 be appended) |
 
 **Implementation:** [SOEPacket][packet]
 
@@ -29,3 +30,4 @@ Calling `GetFinalSOEMessage` on a writer that is set-up to write packets will re
 [packet]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEPacket.cs
 [message]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEMessage.cs
 [handlers]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Handlers/SOEHandlers.cs
+[crc]: https://github.com/Joshsora/LibSOE/wiki/CRC
