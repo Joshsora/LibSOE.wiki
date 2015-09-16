@@ -18,7 +18,7 @@
 [Multi-data][message19]
 
 ## Game-specific Information
-*Free Realms* (Closed-source information)  
+*Free Realms* (Closed-source)  
 [Star Wars Galaxies][starwars]  
 [Vanguard: Saga of Heroes][vgo]
 
