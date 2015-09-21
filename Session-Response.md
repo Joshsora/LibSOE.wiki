@@ -8,7 +8,7 @@ Sent from the server to the client when a connection is accepted.
 **Encryptable** No  
 **Append CRC**: No
 
-**Min Length**: 17 Bytes
+**Min Length**: 19 Bytes
 
 ## Packet Analysis
 ### Details:
