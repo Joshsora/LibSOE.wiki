@@ -1,9 +1,10 @@
 # Protocol
 ### General Information
-[Data types][datatypes]  
+[Connection Handshake][handshake]
 [Seeded CRC32][crc32]  
 [Compression][compression]  
-[Encryption][encryption]
+[Encryption][encryption]  
+[Data types][datatypes]  
 
 ### Packets
 [What is a Packet?][packet]  
@@ -32,8 +33,10 @@
 [message]: https://github.com/Joshsora/LibSOE/wiki/Message
 [message19]: https://github.com/Joshsora/LibSOE/wiki/Multi-data-Message
 
-[datatypes]: https://github.com/Joshsora/LibSOE/wiki/Data-Types
+
+[handshake]: https://github.com/Joshsora/LibSOE/wiki/Connection-Handshake
 [crc32]: https://github.com/Joshsora/LibSOE/wiki/CRC32
+[datatypes]: https://github.com/Joshsora/LibSOE/wiki/Data-Types
 [compression]: https://github.com/Joshsora/LibSOE/wiki/Compression
 [encryption]: https://github.com/Joshsora/LibSOE/wiki/Encryption
 
