@@ -1,6 +1,6 @@
 # Protocol
 ### General Information
-[Connection Handshake][handshake]
+[Connection Handshake][handshake]  
 [Seeded CRC32][crc32]  
 [Compression][compression]  
 [Encryption][encryption]  
