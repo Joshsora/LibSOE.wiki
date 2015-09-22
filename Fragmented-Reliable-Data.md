@@ -1,6 +1,6 @@
 ## Details
 
-This packet is used to send application-specific messages reliably. This packet MUST be responded with a `Reliable Data Acknowledge` packet with the appropriate sequence number.
+This packet is used to send application-specific messages reliably that are too big to fit into a single `Reliable Data` packet. This packet is responded with a `Reliable Data Acknowledge` packet with the appropriate sequence number every couple of fragments, and on the final fragment.
 
 **OpCode**: 0x0D  
 **Compressable**: Yes  
@@ -16,7 +16,7 @@ This packet is used to send application-specific messages reliably. This packet 
 | Message     | message   | N/A        | The message fragment that is being sent. You can find a definition [here][msg]. |
 
 ### Example:
-`00 09 00 00 00 00 00 03 00 01 00`
+`00 0D 00 00 00 00 00 03 00 01 00`
 > Sequence #: 0x00  
 > Total size: 0x03
 > Message: `01 00`  
