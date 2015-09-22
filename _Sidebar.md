@@ -27,7 +27,7 @@
 [packet1]: https://github.com/Joshsora/LibSOE/wiki/Session-Request
 [packet2]: https://github.com/Joshsora/LibSOE/wiki/Session-Response
 [packet9]: https://github.com/Joshsora/LibSOE/wiki/Reliable-Data
-[packetD]: https://github.com/Joshsora/LibSOE/wiki/Reliable-Data
+[packetD]: https://github.com/Joshsora/LibSOE/wiki/Fragmented-Reliable-Data
 [packet15]: https://github.com/Joshsora/LibSOE/wiki/Reliable-Data
 
 [message]: https://github.com/Joshsora/LibSOE/wiki/Message
