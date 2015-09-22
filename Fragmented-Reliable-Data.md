@@ -18,7 +18,7 @@ This packet is used to send application-specific messages reliably that are too 
 ### Example:
 `00 0D 00 00 00 00 00 03 00 01 00`
 > Sequence #: 0x00  
-> Total size: 0x03
+> Total size: 0x03  
 > Message: `01 00`  
 
 [msg]: https://github.com/Joshsora/LibSOE/wiki/Message
