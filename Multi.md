@@ -2,11 +2,9 @@
 This packet can be used to send multiple packets in one single packet.
 
 **OpCode**: 0x03   
-**Compressable**: No  
-**Encryptable**: No  
-**Append CRC**: No
-
-**Min-Length**: 14 Bytes
+**Compressable**: Yes  
+**Encryptable**: Unsure  
+**Append CRC**: Yes
 
 ## Packet Analysis
 ### Details:
