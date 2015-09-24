@@ -14,6 +14,9 @@ This packet is used to send application-specific messages reliably. This packet 
 | Sequence #  | uint16    | Net        | The sequence number of this packet. Used to determine packet-order. |
 | Message     | message   | N/A        | The message that is being sent. You can find a definition [here][msg]. |
 
+## Fragmentation
+If the data in the message exceeds the client's buffer size, then the message should be sent through a `Fragmented Reliable Data` packet rather than a regular `Reliable Data` packet.
+
 ### Example:
 `00 09 00 00 00 01 00`
 > Sequence #: 0x00  
