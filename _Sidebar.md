@@ -10,6 +10,8 @@
 [What is a Packet?][packet]  
 [Session Request][packet1]  
 [Session Response][packet2]  
+[Multi][packet3]  
+[Disconnect][packet5]  
 [Reliable Data][packet9]  
 [Fragmented Reliable Data][packetD]  
 [Reliable Data Acknowledge][packet15]
