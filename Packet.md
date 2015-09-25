@@ -15,7 +15,7 @@ There is a specific set of packets for:
 - Sending [messages][message]
     - 09. [Reliable Data][packet9]
     - 0D. [Fragmented Reliable Data][packetD]
-    - 15. [Reliable Data Acknowledge]packet15]
+    - 15. [Reliable Data Acknowledge][packet15]
 
 A full listing can be found [here][packets].
 
@@ -42,11 +42,12 @@ SOEWriter writer = new SOEWriter(0x02, false);
 
 Calling `GetFinalSOEMessage` on a writer that is set-up to write packets will return null in any case.
 
-[packet]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEPacket.cs
 [message]: https://github.com/Joshsora/LibSOE/wiki/Message
 [handlers]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Handlers/SOEHandlers.cs
 [crc]: https://github.com/Joshsora/LibSOE/wiki/CRC32
 
+[packet]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Interfaces/SOEPacket.cs
+[packets]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Globals/SOEOpCodes.cs
 [packet1]: https://github.com/Joshsora/LibSOE/wiki/Session-Request
 [packet2]: https://github.com/Joshsora/LibSOE/wiki/Session-Response
 [packet3]: https://github.com/Joshsora/LibSOE/wiki/Multi
