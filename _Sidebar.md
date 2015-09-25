@@ -1,7 +1,7 @@
 # Protocol
 ### General Information
 [Connection Handshake][handshake]  
-[Data types][datatypes]  
+[Data Types][datatypes]  
 [CRC32][crc32]  
 [Compression][compression]  
 [Encryption][encryption]  
