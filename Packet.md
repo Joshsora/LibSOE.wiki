@@ -4,17 +4,17 @@ A "packet" is the most basic form of data that can be sent from either the clien
 
 There is a specific set of packets for:
 - Connecting
-    - 01. [Session Request][packet01]
-    - 02. [Session Response][packet02]
+    - 01. [Session Request][packet1]
+    - 02. [Session Response][packet2]
 - Sending multiple packets
-    - 03. [Multi][packet03]
+    - 03. [Multi][packet3]
 - Disconnecting
-    - 05. [Disconnect][packet05]
+    - 05. [Disconnect][packet5]
 - Pinging
-    - 06. [Keep Alive][packet06]
+    - 06. [Keep Alive][packet6]
 - Sending [messages][message]
-    - 09. [Reliable Data][packet09]
-    - 0D. [Fragmented Reliable Data][packet0D]
+    - 09. [Reliable Data][packet9]
+    - 0D. [Fragmented Reliable Data][packetD]
     - 15. [Reliable Data Acknowledge]packet15]
 
 A full listing can be found [here][packets].
