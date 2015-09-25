@@ -1,14 +1,13 @@
 # Protocol
 ### General Information
-***
 [Connection Handshake][handshake]  
 [Data Types][datatypes]  
+
 [CRC32][crc32]  
 [Compression][compression]  
 [Encryption][encryption]  
 
 ### Packets
-***
 [~~. What is a Packet?][packet]  
 [01. Session Request][packet1]  
 [02. Session Response][packet2]  
@@ -19,12 +18,10 @@
 [15. Reliable Data Acknowledge][packet15]
 
 ### Messages
-***
 [~~. What is a Message?][message]  
 [19. Multi-data][message19]
 
 ## Game-specific Information
-***
 *Free Realms* (Coming Soon...)  
 [Star Wars Galaxies][starwars]  
 [Vanguard: Saga of Heroes][vgo]
