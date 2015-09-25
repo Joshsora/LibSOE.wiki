@@ -1,17 +1,32 @@
 ## Details
 *This will not explain the basics of networking, but more specifically what an `SOEPacket` is.*  
-A "packet" is the most basic form of data that can be sent from either the client or server. There is a specific set of control packets for:
-* Connecting
-* Disconnecting
-* Sending [messages][message]
+A "packet" is the most basic form of data that can be sent from either the client or server.
+
+There is a specific set of packets for:
+- Connecting
+    - 01. [Session Request][packet01]
+    - 02. [Session Response][packet02]
+- Sending multiple packets
+    - 03. [Multi][packet03]
+- Disconnecting
+    - 05. [Disconnect][packet05]
+- Pinging
+    - 06. [Keep Alive][packet06]
+- Sending [messages][message]
+    - 09. [Reliable Data][packet09]
+    - 0D. [Fragmented Reliable Data][packet0D]
+    - 15. [Reliable Data Acknowledge]packet15]
+
+A full listing can be found [here][packets].
 
 | Name          | Type    | Byte-Order | Description                                                    |
 |---------------|---------|------------|----------------------------------------------------------------|
 | OpCode        | uint16  | Net        | The type of packet. (The operation that should be carried out) |
-| Compression   | boolean | N/A        | Determines whether the packet args are compressed. (Will only appear in compress-able packets) |
+| Packet Header | N/A     | N/A        | Determines whether the packet args are compressed, or encrypted. |
 | Packet Args   | N/A     | N/A        | The data for this packet.                                      |
-| CRC Checksum  | byte[]  | Net        | The CRC of the entire contents of the packet. More info [here][crc]. (Will only appear if the packet requires that a CRC32 be appended) |
+| CRC Checksum  | byte[]  | Net        | The CRC of the entire contents of the packet. More info [here][crc]. |
 
+**Note**: The packet header and CRC checksum only appear in packets *after* the initial connection handshake.  
 **Implementation:** [SOEPacket][packet]
 
 ## Handling a Packet
