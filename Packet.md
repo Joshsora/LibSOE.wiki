@@ -46,3 +46,12 @@ Calling `GetFinalSOEMessage` on a writer that is set-up to write packets will re
 [message]: https://github.com/Joshsora/LibSOE/wiki/Message
 [handlers]: https://github.com/Joshsora/LibSOE/blob/master/LibSOE/Handlers/SOEHandlers.cs
 [crc]: https://github.com/Joshsora/LibSOE/wiki/CRC32
+
+[packet1]: https://github.com/Joshsora/LibSOE/wiki/Session-Request
+[packet2]: https://github.com/Joshsora/LibSOE/wiki/Session-Response
+[packet3]: https://github.com/Joshsora/LibSOE/wiki/Multi
+[packet5]: https://github.com/Joshsora/LibSOE/wiki/Disconnect
+[packet6]: https://github.com/Joshsora/LibSOE/wiki/Keep-Alive
+[packet9]: https://github.com/Joshsora/LibSOE/wiki/Reliable-Data
+[packetD]: https://github.com/Joshsora/LibSOE/wiki/Fragmented-Reliable-Data
+[packet15]: https://github.com/Joshsora/LibSOE/wiki/Reliable-Data-Acknowledge
