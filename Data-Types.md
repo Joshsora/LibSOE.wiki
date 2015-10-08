@@ -16,4 +16,4 @@ This is a list of common sendable data types used in the SOE protocol.
 | UString    | string | A UNICODE encoded string with a UInt32 `length` at the start.  |
 | NString    | string | A null-terminated string. Ends when the reader reaches a 0x00. |
 | Blob       | byte[] | A blob is a byte-array with a UInt32 `length` at the start.    |
-| Length     | N/A    | `{ byte l, [byte n, n bytes] }`  If byte `l` is 0xFF, then the following byte is how many bytes to add onto the first, and then the bytes. For example, `FF 01 01` would equal 256. |
+| Length     | N/A    | `{ byte l, [byte n, byte[n] b] }`  If byte `l` is 0xFF, then the following byte is how many bytes to add onto the first, and then the bytes. For example, `FF 01 01` would equal 256. |
